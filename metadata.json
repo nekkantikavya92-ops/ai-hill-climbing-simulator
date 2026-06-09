@@ -1,0 +1,6 @@
+{
+  "name": "AI Hill Climbing Car Simulator",
+  "description": "An interactive web simulator demonstrating the Hill Climbing optimization algorithm, local search heuristics, random restarts, and comparison with BFS and Random Search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
